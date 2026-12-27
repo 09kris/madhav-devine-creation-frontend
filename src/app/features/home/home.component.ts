@@ -71,7 +71,7 @@ import { RevealDirective } from '../../shared/components/reveal.directive';
               </span>
             </div>
             <div class="product-info">
-              <p class="product-category">{{product.category?.name}}</p>
+              <p class="product-category">{{product.category.name}}</p>
               <h3>{{product.name}}</h3>
               <div class="product-price">
                 <span class="price">&#8377;{{product.discountPrice || product.price}}</span>

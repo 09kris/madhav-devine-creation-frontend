@@ -67,7 +67,7 @@ import { Category, Subcategory, Product } from '../../core/models/models';
                   <span *ngIf="product.stock === 0" class="badge-out">Out of Stock</span>
                 </div>
                 <div class="product-info">
-                  <p class="product-category">{{product.category?.name}}</p>
+                  <p class="product-category">{{product.category.name}}</p>
                   <h3>{{product.name}}</h3>
                   <div class="product-price">
                     <span class="price">₹{{product.discountPrice || product.price}}</span>

@@ -174,7 +174,7 @@ type Tab = 'categories' | 'subcategories' | 'products' | 'orders';
             <tr *ngFor="let prod of products">
               <td><img [src]="prod.images[0] || 'assets/placeholder.jpg'" width="50" height="50" style="object-fit:cover;border-radius:4px"></td>
               <td>{{prod.name}}</td>
-              <td>{{prod.category?.name}}</td>
+              <td>{{prod.category.name}}</td>
               <td>₹{{prod.discountPrice || prod.price}}<span *ngIf="prod.discountPrice" style="text-decoration:line-through;color:#999;font-size:12px;margin-left:4px">₹{{prod.price}}</span></td>
               <td>{{prod.stock}}</td>
               <td>{{prod.isFeatured ? '⭐' : '—'}}</td>
