@@ -5,7 +5,7 @@ import { Category, Subcategory, Product, ProductResponse, Order } from '../model
 
 @Injectable({ providedIn: 'root' })
 export class ApiService {
-  private base = 'http://localhost:5000/api';
+  private readonly base = 'https://madhav-devine-creation-backend.krisheruwala000.workers.dev/api';
 
   constructor(private http: HttpClient) {}
 
