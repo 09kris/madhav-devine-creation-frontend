@@ -82,6 +82,11 @@ export class ApiService {
 
   // Auth
   login(email: string, password: string): Observable<any> {
-    return this.http.post(`${this.base}/auth/login`, { email, password });
+    const body = new HttpParams()
+      .set('email', email)
+      .set('password', password);
+    return this.http.post(`${this.base}/auth/login`, body, {
+      headers: new HttpHeaders({ 'Content-Type': 'application/x-www-form-urlencoded' })
+    });
   }
 }
